@@ -42,7 +42,7 @@ $$('.row + .dots').forEach(dots => {
 });
 
 /* ---- More and Less on guest stories (Luxury Getaway) ---- */
-$$('.more').forEach(button => button.addEventListener('click', () => {
+$$('.more[aria-controls]').forEach(button => button.addEventListener('click', () => {
   const story = $(`#${button.getAttribute('aria-controls')}`);
   story.hidden = !story.hidden;
   button.setAttribute('aria-expanded', !story.hidden);
