@@ -26,8 +26,8 @@ document.addEventListener('keydown', e => {
 // Search has no results page in this prototype, so pressing Enter stays on the page.
 $('#findForm').addEventListener('submit', e => e.preventDefault());
 
-// Placeholder links in ads and footers stay at the current scroll position.
-$$('a[data-placeholder-link][href="#"], footer a[href="#"]').forEach(link => {
+// Keep placeholder links from scrolling to the top.
+$$('a[href="#"]').forEach(link => {
   link.addEventListener('click', event => event.preventDefault());
 });
 
