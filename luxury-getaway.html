@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Luxury Getaway | Taniti tourism prototype</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;600;700&family=Yeseva+One&display=swap" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap bar">
+        <a class="logo" href="index.html" aria-label="Taniti home">
+          <svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true">
+            <circle cx="20" cy="20" r="20" fill="#0b5563" />
+            <circle cx="28" cy="13" r="5" fill="#ffc56b" />
+            <path d="M4 28 15 13h4l12 15z" fill="#f4f8f7" />
+            <path d="M2 28h36a20 20 0 0 1-36 0z" fill="#e2503a" />
+          </svg>
+          Taniti
+        </a>
+        <nav id="nav" aria-label="Main">
+          <a href="#">Things to Do</a>
+          <a href="#">Where to Stay</a>
+          <a href="#">Dining</a>
+          <div class="drop">
+            <button id="tripBtn" type="button" aria-expanded="false" aria-controls="tripMenu" aria-current="true">
+              Plan Your Trip
+              <span class="caret" aria-hidden="true"></span>
+            </button>
+            <div id="tripMenu" hidden>
+              <a href="luxury-getaway.html">Luxury Getaway</a>
+              <a href="#">Family Vacation</a>
+              <a href="#">Romantic Escape</a>
+              <a href="#">Business Travel</a>
+              <a href="#">Weddings and Groups</a>
+            </div>
+          </div>
+          <a href="#">Travel Essentials</a>
+        </nav>
+        <form class="find" id="findForm" role="search">
+          <label class="sr" for="findBox">Search the site</label>
+          <input id="findBox" type="search" placeholder="Search" autocomplete="off" />
+        </form>
+        <a class="icon" href="#" aria-label="Search">
+          <svg
+            viewBox="0 0 24 24"
+            width="22"
+            height="22"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <circle cx="10.5" cy="10.5" r="6.5" />
+            <path d="m16 16 5 5" />
+          </svg>
+        </a>
+        <a class="btn main bookNow" href="#">Book Now</a>
+        <button class="icon" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+          <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <div class="page-nav">
+        <div class="wrap">
+          <nav class="crumb" aria-label="Breadcrumb">
+            <ol>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="#">Plan Your Trip</a></li>
+              <li><span aria-current="page">Luxury Getaway</span></li>
+            </ol>
+          </nav>
+          <nav class="jump" aria-label="On this page">
+            <strong>EXPLORE:</strong>
+            <a href="#stays">Stays</a>
+            <span class="jump-item"><span aria-hidden="true">|</span><a href="#activities">Activities</a></span>
+            <span class="jump-item"><span aria-hidden="true">|</span><a href="#dining">Dining</a></span>
+          </nav>
+        </div>
+      </div>
+      <section class="hero">
+        <div class="wrap">
+          <h1>Luxury Escapes in Taniti</h1>
+          <p>Quiet stays, private tours, and island dining for two.</p>
+          <div class="acts">
+            <a class="btn main" href="#">Book Your Getaway</a>
+            <a class="btn" href="#">Talk to a Concierge</a>
+          </div>
+        </div>
+      </section>
+      <section class="band" id="stays">
+        <div class="wrap">
+          <h2>Luxury Resort Stay</h2>
+          <div class="row row-3">
+            <article class="card">
+              <img src="https://placehold.co/600x360" alt="Photo: Ocean View Suite" />
+              <div>
+                <h3>Ocean View Suite</h3>
+                <p>Unwind with views of the water.</p>
+                <ul>
+                  <li>Private balcony</li>
+                  <li>King-size bed</li>
+                </ul>
+                <p class="price">
+                  <b>From $420</b>
+                  per night
+                  <small>Sample price</small>
+                </p>
+                <div class="go">
+                  <a class="btn main" href="#">Check Availability</a>
+                  <a class="btn" href="#" aria-label="View Details: Ocean View Suite">View Details</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <img src="https://placehold.co/600x360" alt="Photo: Honeymoon Suite" />
+              <div>
+                <h3>Honeymoon Suite</h3>
+                <p>A romantic retreat for two.</p>
+                <ul>
+                  <li>Intimate setting</li>
+                  <li>Private terrace</li>
+                </ul>
+                <p class="price">
+                  <b>From $480</b>
+                  per night
+                  <small>Sample price</small>
+                </p>
+                <div class="go">
+                  <a class="btn main" href="#">Check Availability</a>
+                  <a class="btn" href="#" aria-label="View Details: Honeymoon Suite">View Details</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <img src="https://placehold.co/600x360" alt="Photo: Private Residence Suite" />
+              <div>
+                <h3>Private Residence Suite</h3>
+                <p>Condo-style comfort and privacy.</p>
+                <ul>
+                  <li>Separate living area</li>
+                  <li>Space for an extended stay</li>
+                </ul>
+                <p class="price">
+                  <b>From $650</b>
+                  per night
+                  <small>Sample price</small>
+                </p>
+                <div class="go">
+                  <a class="btn main" href="#">Check Availability</a>
+                  <a class="btn" href="#" aria-label="View Details: Private Residence Suite">View Details</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="dots" aria-hidden="true">
+            <i class="on"></i>
+            <i></i>
+            <i></i>
+          </div>
+        </div>
+      </section>
+      <section class="band tint" id="activities">
+        <div class="wrap">
+          <h2>Curated Island Adventures</h2>
+          <div class="row row-4">
+            <article class="card">
+              <img src="https://placehold.co/600x360" alt="Photo: helicopter over the island" />
+              <div>
+                <h3>Private Helicopter Tour</h3>
+                <p>See the island from above.</p>
+                <ul>
+                  <li>Volcano views</li>
+                  <li>Beach views</li>
+                </ul>
+                <div class="go"><a class="btn" href="#" aria-label="View Details: Private Helicopter Tour">View Details</a></div>
+              </div>
+            </article>
+            <article class="card">
+              <img src="https://placehold.co/600x360" alt="Photo: fishing boat" />
+              <div>
+                <h3>Private Fishing Charter</h3>
+                <p>A chartered trip for two.</p>
+                <ul>
+                  <li>Fishing off the coast</li>
+                  <li>A boat of your own</li>
+                </ul>
+                <div class="go"><a class="btn" href="#" aria-label="View Details: Private Fishing Charter">View Details</a></div>
+              </div>
+            </article>
+            <article class="card">
+              <img src="https://placehold.co/600x360" alt="Photo: tour boat" />
+              <div>
+                <h3>Island Boat Tour</h3>
+                <p>See Taniti from the sea.</p>
+                <ul>
+                  <li>Rocky and sandy coast</li>
+                  <li>Yellow Leaf Bay</li>
+                </ul>
+                <div class="go"><a class="btn" href="#" aria-label="View Details: Island Boat Tour">View Details</a></div>
+              </div>
+            </article>
+            <article class="card">
+              <img src="https://placehold.co/600x360" alt="Photo: volcano" />
+              <div>
+                <h3>Volcano Visit</h3>
+                <p>Visit a small active volcano.</p>
+                <ul>
+                  <li>Mountain interior</li>
+                  <li>Rainforest scenery</li>
+                </ul>
+                <div class="go"><a class="btn" href="#" aria-label="View Details: Volcano Visit">View Details</a></div>
+              </div>
+            </article>
+          </div>
+          <div class="dots" aria-hidden="true">
+            <i class="on"></i>
+            <i></i>
+            <i></i>
+            <i></i>
+          </div>
+        </div>
+      </section>
+      <section class="band" id="dining">
+        <div class="wrap">
+          <h2>Signature Wellness and Dining</h2>
+          <div class="row row-3">
+            <article class="card">
+              <img src="https://placehold.co/600x360" alt="Photo: local fish dish" />
+              <div>
+                <h3>Curated Island Dining</h3>
+                <p>Try the food Taniti is known for.</p>
+                <ul>
+                  <li>Local fish and rice</li>
+                  <li>Pan-Asian restaurants</li>
+                </ul>
+                <div class="go"><a class="btn" href="#" aria-label="View Details: Curated Island Dining">View Details</a></div>
+              </div>
+            </article>
+            <article class="card">
+              <img src="https://placehold.co/600x360" alt="Photo: white sand beach" />
+              <div>
+                <h3>Private Beach Escape</h3>
+                <p>Unwind with a personalized beach day.</p>
+                <ul>
+                  <li>White sandy beaches</li>
+                  <li>Yellow Leaf Bay</li>
+                </ul>
+                <div class="go"><a class="btn" href="#" aria-label="View Details: Private Beach Escape">View Details</a></div>
+              </div>
+            </article>
+            <article class="card">
+              <img src="https://placehold.co/600x360" alt="Photo: art gallery" />
+              <div>
+                <h3>Island Art Encounters</h3>
+                <p>An easy afternoon of local art.</p>
+                <ul>
+                  <li>Near Merriton Landing</li>
+                  <li>Easy to explore on foot</li>
+                </ul>
+                <div class="go"><a class="btn" href="#" aria-label="View Details: Island Art Encounters">View Details</a></div>
+              </div>
+            </article>
+          </div>
+          <div class="dots" aria-hidden="true">
+            <i class="on"></i>
+            <i></i>
+            <i></i>
+          </div>
+        </div>
+      </section>
+      <section class="band curate">
+        <div class="wrap">
+          <div>
+            <h2>Let Us Curate Your Taniti Escape</h2>
+            <p>Our concierge can help personalize your stay, island experiences, and dining into one effortless itinerary.</p>
+            <p>
+              <b>Does it cost extra?</b>
+              Planning help is free. You pay only for what you book.
+              <small>Sample policy</small>
+            </p>
+          </div>
+          <a class="btn" href="#">Talk to a Concierge</a>
+        </div>
+      </section>
+      <section class="band">
+        <div class="wrap">
+          <h2>Signature Escape Stories</h2>
+          <div class="row row-3">
+            <article class="card story">
+              <div class="who">
+                <span>Photo</span>
+                <div>
+                  <h3>Guest Name 01</h3>
+                  <p>Category: Luxury Stay</p>
+                </div>
+              </div>
+              <p>“Placeholder review. Replace with a real guest quote.”</p>
+              <p id="more01" hidden>The full story from this guest will appear here.</p>
+              <button class="more" type="button" aria-expanded="false" aria-controls="more01">More</button>
+            </article>
+            <article class="card story">
+              <div class="who">
+                <span>Photo</span>
+                <div>
+                  <h3>Guest Name 02</h3>
+                  <p>Category: Luxury Stay</p>
+                </div>
+              </div>
+              <p>“Placeholder review. Replace with a real guest quote.”</p>
+              <p id="more02" hidden>The full story from this guest will appear here.</p>
+              <button class="more" type="button" aria-expanded="false" aria-controls="more02">More</button>
+            </article>
+            <article class="card story">
+              <div class="who">
+                <span>Photo</span>
+                <div>
+                  <h3>Guest Name 03</h3>
+                  <p>Category: Luxury Stay</p>
+                </div>
+              </div>
+              <p>“Placeholder review. Replace with a real guest quote.”</p>
+              <p id="more03" hidden>The full story from this guest will appear here.</p>
+              <button class="more" type="button" aria-expanded="false" aria-controls="more03">More</button>
+            </article>
+          </div>
+          <div class="dots" aria-hidden="true">
+            <i class="on"></i>
+            <i></i>
+            <i></i>
+          </div>
+        </div>
+      </section>
+      <section class="band tint">
+        <div class="wrap">
+          <h2>Local Restaurants and Tour Guides</h2>
+          <div class="row row-3">
+            <a class="card" href="#" data-placeholder-link>
+              <img src="https://placehold.co/600x360" alt="Photo: local fish dish" />
+              <span class="tag">Sponsored</span>
+              <div>
+                <h3>Restaurant Ad 1</h3>
+                <p>Name, one-line offer, and link</p>
+              </div>
+            </a>
+            <a class="card" href="#" data-placeholder-link>
+              <img src="https://placehold.co/600x360" alt="Photo: rainforest path" />
+              <span class="tag">Sponsored</span>
+              <div>
+                <h3>Tour Guide Ad</h3>
+                <p>Name, one-line offer, and link</p>
+              </div>
+            </a>
+            <a class="card" href="#" data-placeholder-link>
+              <img src="https://placehold.co/600x360" alt="Photo: Pan-Asian dish" />
+              <span class="tag">Sponsored</span>
+              <div>
+                <h3>Restaurant Ad 2</h3>
+                <p>Name, one-line offer, and link</p>
+              </div>
+            </a>
+          </div>
+          <div class="dots" aria-hidden="true">
+            <i class="on"></i>
+            <i></i>
+            <i></i>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap cols">
+        <section>
+          <h2>Contact</h2>
+          <p>Phone, email and address to be supplied by the tourism office.</p>
+          <a href="#">Talk to a Concierge</a>
+        </section>
+        <section>
+          <h2>Quick Links</h2>
+          <a href="#">Things to Do</a>
+          <a href="#">Where to Stay</a>
+          <a href="#">Dining</a>
+          <a href="#">Plan Your Trip</a>
+          <a href="#">Travel Essentials</a>
+        </section>
+        <section>
+          <h2>Follow Us</h2>
+          <p>Social media links go here once the accounts exist.</p>
+        </section>
+        <section>
+          <h2>Newsletter</h2>
+          <label for="newsMail">Email address</label>
+          <div class="join">
+            <input id="newsMail" type="email" autocomplete="off" />
+            <a class="btn main" href="#">Sign Up</a>
+          </div>
+        </section>
+      </div>
+      <p class="wrap legal">
+        © 2027 Taniti Tourism. All rights reserved. Student prototype for a fictional island: nothing here can really be booked, and forms send
+        nothing.
+      </p>
+    </footer>
+    <script src="site.js"></script>
+  </body>
+</html>
